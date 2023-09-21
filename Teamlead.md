@@ -8,6 +8,6 @@ De eerstejaars kregen vandaag les over documenteren en kampvuursessies. Ik ging 
 
 Daarna hielp ik een andere student door [classes](https://github.com/Ryank2004/your-tribe-profile-card/blob/main/index.html#L28C20-L28C20) aan te maken voor hem zodat hij zijn profile-card tekst kon wijzigen.
 
-Ik hielp een [andere student](https://github.com/rileyesther/your-tribe-squad-page) met haar ontwerp van een deck speelkaarten te realiseren. Ik had een simpele breakdownschets met wat uitleg voor haar gemaakt zodat ze het wat beter kon begrijpen.
+Ik hielp een [andere student](https://github.com/rileyesther/your-tribe-squad-page/wiki/%E2%9C%85DoD#nieuwe-breakdownschetsen) met haar ontwerp van een deck speelkaarten te realiseren. Ik had een simpele breakdownschets met wat uitleg voor haar gemaakt zodat ze het wat beter kon begrijpen.
 
 ![image](https://github.com/IvarSchuyt/your-tribe-for-life-team-lead/assets/112855849/f3236dcb-3003-4b92-b006-9ed1d3c8e449)
