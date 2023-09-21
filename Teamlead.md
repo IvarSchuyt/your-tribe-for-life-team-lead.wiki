@@ -9,5 +9,6 @@ De eerstejaars kregen vandaag les over documenteren en kampvuursessies. Ik ging 
 Daarna hielp ik een andere student door [classes](https://github.com/Ryank2004/your-tribe-profile-card/blob/main/index.html#L28C20-L28C20) aan te maken voor hem zodat hij zijn profile-card tekst kon wijzigen.
 
 Ik hielp een [andere student](https://github.com/rileyesther/your-tribe-squad-page/wiki/%E2%9C%85DoD#nieuwe-breakdownschetsen) met haar ontwerp van een deck speelkaarten te realiseren. Ik had een simpele breakdownschets met wat uitleg voor haar gemaakt zodat ze het wat beter kon begrijpen.
-
 ![IMG_0598](https://github.com/IvarSchuyt/your-tribe-for-life-team-lead/assets/112855849/33afeb07-339c-4fa9-949c-520ecb2e7d59)
+
+Ik probeerde [een student](https://github.com/Naddybs/your-tribe-squad-page) te helpen met haar flexbox. Na lang proberen lukte dit uiteindelijk niet dus ik heb maar om hulp gevraagd van een docent om haar tijd niet verder te verspillen. Wel wees ik haar erop dat er een [goede guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) is voor flexbox en dat ze zelfs grids kon gebruiken voor dit in plaats van flexbox.
