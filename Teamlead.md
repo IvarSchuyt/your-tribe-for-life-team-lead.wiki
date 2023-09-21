@@ -10,4 +10,4 @@ Daarna hielp ik een andere student door [classes](https://github.com/Ryank2004/y
 
 Ik hielp een [andere student](https://github.com/rileyesther/your-tribe-squad-page/wiki/%E2%9C%85DoD#nieuwe-breakdownschetsen) met haar ontwerp van een deck speelkaarten te realiseren. Ik had een simpele breakdownschets met wat uitleg voor haar gemaakt zodat ze het wat beter kon begrijpen.
 
-![image](https://github.com/IvarSchuyt/your-tribe-for-life-team-lead/assets/112855849/f3236dcb-3003-4b92-b006-9ed1d3c8e449)
+![IMG_0598](https://github.com/IvarSchuyt/your-tribe-for-life-team-lead/assets/112855849/33afeb07-339c-4fa9-949c-520ecb2e7d59)
