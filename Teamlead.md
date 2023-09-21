@@ -5,3 +5,7 @@ De leerlingen waren nog niet begonnen met coderen en hadden als opdracht om een 
 
 # 20/09
 De eerstejaars kregen vandaag les over documenteren en kampvuursessies. Ik ging de groepjes langs om mensen te helpen. Ik hielp een student met zijn testfase door hem [issues](https://github.com/RubenErhardt/your-tribe-squad-page/issues/4) te geven op zijn squadpage website. Ik gaf hem als extra feedback dat hij met kleine stappen kon beginnen bij het responsive maken van zijn site. 
+
+Daarna hielp ik een andere student door [classes](https://github.com/Ryank2004/your-tribe-profile-card/blob/main/index.html#L28C20-L28C20) aan te maken voor hem zodat hij zijn profile-card tekst kon wijzigen.
+
+Ik hielp een [andere student](https://github.com/rileyesther/your-tribe-squad-page) met haar ontwerp van een deck speelkaarten te realiseren. Ik zorgde ervoor dat alle elementen goed stonden.
