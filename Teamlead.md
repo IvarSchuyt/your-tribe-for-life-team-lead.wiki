@@ -12,3 +12,6 @@ Ik hielp een [andere student](https://github.com/rileyesther/your-tribe-squad-pa
 ![IMG_0598](https://github.com/IvarSchuyt/your-tribe-for-life-team-lead/assets/112855849/33afeb07-339c-4fa9-949c-520ecb2e7d59)
 
 Ik probeerde [een student](https://github.com/Naddybs/your-tribe-squad-page) te helpen met haar flexbox. Na lang proberen lukte dit uiteindelijk niet dus ik heb maar om hulp gevraagd van een docent om haar tijd niet verder te verspillen. Wel wees ik haar erop dat er een [goede guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) is voor flexbox en dat ze zelfs grids kon gebruiken voor dit in plaats van flexbox.
+
+# 04/10
+Vandaag ging de presentatie over typografie en leesbaarheid. We moesten kijken of de CSS van de groep een beetje in orde was en bijvoorbeeld als tip geven om in plaats van pixels rem/em te gaan gebruiken. Bij dit groepje heb ik een [issue](https://github.com/Ryank2004/the-client-website/issues/5) ingeschoten waar ik dat als tip gaf. Na het schrijven van de issue vertelde ik ook iets uitgebreider wat ik ermee bedoelde.
