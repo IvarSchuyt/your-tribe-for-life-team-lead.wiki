@@ -15,3 +15,9 @@ Ik probeerde [een student](https://github.com/Naddybs/your-tribe-squad-page) te 
 
 # 04/10
 Vandaag ging de presentatie over typografie en leesbaarheid. We moesten kijken of de CSS van de groep een beetje in orde was en bijvoorbeeld als tip geven om in plaats van pixels rem/em te gaan gebruiken. Bij dit groepje heb ik een [issue](https://github.com/Ryank2004/the-client-website/issues/5) ingeschoten waar ik dat als tip gaf. Na het schrijven van de issue vertelde ik ook iets uitgebreider wat ik ermee bedoelde.
+
+# 11/10
+
+We hebben met zijn drieën iemand geholpen met 
+https://github.com/pommelienn/the-client-website
+https://github.com/wingsvn/the-client-website/wiki/bouwen
