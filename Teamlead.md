@@ -20,5 +20,5 @@ Vandaag ging de presentatie over typografie en leesbaarheid. We moesten kijken o
 
 We hebben met zijn drieën iemand geholpen met het mergen van code.
 https://github.com/pommelienn/the-client-website
-Ook heb ik iemand uitgelegd hoe je images kan resizen in de github wiki en readme.
+Ook heb ik iemand uitgelegd hoe je images kan resizen en codeblocks aanmaakt in de github wiki.
 https://github.com/wingsvn/the-client-website/wiki/bouwen
