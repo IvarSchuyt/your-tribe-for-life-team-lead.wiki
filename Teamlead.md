@@ -18,6 +18,6 @@ Vandaag ging de presentatie over typografie en leesbaarheid. We moesten kijken o
 
 # 11/10
 
-We hebben met zijn drieën iemand geholpen met 
+We hebben met zijn drieën iemand geholpen met het mergen van code.
 https://github.com/pommelienn/the-client-website
 https://github.com/wingsvn/the-client-website/wiki/bouwen
