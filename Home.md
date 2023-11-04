@@ -1,1 +1,1 @@
-Welcome to the your-tribe-for-life-team-lead wiki!
+In deze wiki hou ik bewijslast bij voor de deeltaak teamlead.
