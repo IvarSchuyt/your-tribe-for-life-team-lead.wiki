@@ -26,4 +26,11 @@ https://github.com/wingsvn/the-client-website/wiki/bouwen
 # 18/10
 Vandaag hebben de eerstejaars les gehad over kleur contrasten met betrekking tot accessibility.
 
-Ik heb vandaag Jesse en Yusing geholpen met de opdracht. Jesse snapte niet wat interactive elements waren en headings. Dus deze heb ik hem uitgelegd en ik heb hem de site [html validator](https://validator.w3.org/). Daarnaast heb ik hem aanbevolen om de [documentatie](https://github.com/fdnd-task/all-human-wcag-audit/blob/main/docs/INSTRUCTIONS.md) van de opdracht te lezen waarbij hij zelf kon lezen. Yusing die wist niet welke programma ze moest downloaden die in de les was aanbevolen dus ik heb haar verteld welke het was en geverifieerd dat het de juiste was
+Ik heb vandaag Jesse en Yusing geholpen met de opdracht. Jesse snapte niet wat interactive elements waren en headings. Dus deze heb ik hem uitgelegd en ik heb hem de site [html validator](https://validator.w3.org/). Daarnaast heb ik hem aanbevolen om de [documentatie](https://github.com/fdnd-task/all-human-wcag-audit/blob/main/docs/INSTRUCTIONS.md) van de opdracht te lezen waarbij hij zelf kon lezen. Yusing die wist niet welke programma ze moest downloaden die in de les was aanbevolen dus ik heb haar verteld welke het was en geverifieerd dat het de juiste was.
+
+# 06/12
+
+We hebben naar eerstejaars hun javascript oefening gekeken en feedback over de code gegeven. Ook presenteerden we onze creative coding spike 1 aan ze. Ik was erg onder de indruk van hun vooruitgang en heb dus eigenlijk alleen positieve issues ingeschoten.
+https://github.com/Daan645/JSprojecten/issues/2#issuecomment-1846884059
+https://github.com/J3SS3HVA/fix-the-flow-interactive-website/issues/1#event-11203311909
+https://github.com/RubenErhardt/fix-the-flow-interactive-website/issues/2#event-11191196012
