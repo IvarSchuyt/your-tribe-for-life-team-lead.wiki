@@ -34,3 +34,7 @@ We hebben naar eerstejaars hun javascript oefening gekeken en feedback over de c
 https://github.com/Daan645/JSprojecten/issues/2#issuecomment-1846884059
 https://github.com/J3SS3HVA/fix-the-flow-interactive-website/issues/1#event-11203311909
 https://github.com/RubenErhardt/fix-the-flow-interactive-website/issues/2#event-11191196012
+
+# 11/12
+
+We hebben met ons teamlead groepje [Misah](https://github.com/MisahSaid/fix-the-flow-interactive-website/wiki/4.-Integreren--%F0%9F%93%8C#javascript-) geholpen, die zelf naar ons toe kwam met vragen over haar interactive element voor haar website. We hebben haar advies gegeven over wat een handige functie was in haar geval en we hebben ook feedback gegeven op haar breakdownschets.
